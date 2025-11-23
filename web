@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Machinery Locate - Request Machinery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #1d4d2d;
+            padding: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #1d4d2d;
+        }
+
+        label {
+            font-weight: bold;
+            margin-top: 15px;
+            display: block;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 14px;
+            background: #1d4d2d;
+            color: white;
+            border: none;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #2d6f45;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Machinery Locate</h1>
+    <p>Find the used agricultural machinery you need</p>
+</header>
+
+<div class="container">
+    <h2>Request Machinery</h2>
+
+    <form action="submit.php" method="POST">
+        
+        <label>Machinery Type</label>
+        <input type="text" name="type" placeholder="Tractor, baler, sprayer..." required>
+
+        <label>Brand</label>
+        <input type="text" name="brand" placeholder="Case, John Deere, New Holland..." required>
+
+        <label>Maximum Price (£)</label>
+        <input type="number" name="price" placeholder="e.g. 30000" required>
+
+        <label>Maximum Age (Years)</label>
+        <input type="number" name="age" placeholder="e.g. 10" required>
+
+        <label>Your Name</label>
+        <input type="text" name="name" required>
+
+        <label>Your Email</label>
+        <input type="email" name="email" required>
+
+        <label>Additional Details</label>
+        <textarea name="details" rows="4" placeholder="Any extra requirements..."></textarea>
+
+        <button type="submit">Submit Request</button>
+    </form>
+</div>
+
+</body>
+</html>
